@@ -1,3 +1,10 @@
+@import "ag-grid-community/styles/ag-grid.css";
+@import "ag-grid-community/styles/ag-theme-alpine.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -11,3 +18,120 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.ag-theme-alpine {
+  --ag-background-color: #f8fafc;
+  --ag-odd-row-background-color: #f8fafc;
+  --ag-row-hover-background-color: #eff6ff;
+  --ag-header-background-color: #f8fafc;
+  --ag-header-foreground-color: #0f172a;
+  --ag-foreground-color: #0f172a;
+  --ag-border-color: #cbd5e1;
+  --ag-row-border-color: #e2e8f0;
+  --ag-input-border-color: #cbd5e1;
+  --ag-input-focus-border-color: #2563eb;
+  --ag-input-focus-box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.15);
+  --ag-selection-background-color: rgba(16, 185, 129, 0.12);
+  --ag-selection-foreground-color: #065f46;
+}
+
+.ag-theme-alpine .ag-header-cell {
+  background-color: #f8fafc;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.ag-theme-alpine .ag-header-cell-label {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.ag-theme-alpine .ag-row-hover {
+  background-color: #e2e8f0 !important;
+}
+
+.ag-theme-alpine .ag-cell {
+  border-right: 1px solid #e2e8f0;
+}
+
+.ag-theme-alpine .ag-cell-focus {
+  outline: 2px solid rgba(59, 130, 246, 0.35);
+}
+
+.ag-theme-alpine .ag-filter-body {
+  background-color: #ffffff;
+}
+
+.ag-theme-alpine .ag-overlay-loading-center,
+.ag-theme-alpine .ag-overlay-no-rows-center {
+  background-color: #f8fafc;
+}
+
+/* AG Grid Dark Mode Overrides */
+.ag-theme-alpine-dark {
+  --ag-background-color: rgb(15, 23, 42);
+  --ag-grid-size: 8px;
+  --ag-list-item-height: 28px;
+  --ag-row-height: 28px;
+  --ag-header-height: 32px;
+  --ag-header-foreground-color: rgb(207, 250, 254);
+  --ag-header-background-color: rgb(30, 41, 59);
+  --ag-header-cell-hover-background-color: rgb(51, 65, 85);
+  --ag-header-cell-moving-background-color: rgb(71, 85, 105);
+  --ag-odd-row-background-color: rgb(15, 23, 42);
+  --ag-row-hover-background-color: rgb(30, 41, 59);
+  --ag-row-border-color: rgb(51, 65, 85);
+  --ag-cell-horizontal-border: 1px solid rgb(51, 65, 85);
+  --ag-foreground-color: rgb(203, 213, 225);
+  --ag-secondary-foreground-color: rgb(148, 163, 184);
+  --ag-border-color: rgb(51, 65, 85);
+  --ag-input-focus-border-color: rgb(56, 189, 248);
+  --ag-input-focus-box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.1);
+  --ag-input-disabled-background-color: rgb(30, 41, 59);
+  --ag-input-disabled-border-color: rgb(51, 65, 85);
+  --ag-chip-background-color: rgb(30, 41, 59);
+  --ag-chip-border-color: rgb(51, 65, 85);
+}
+
+.ag-theme-alpine-dark .ag-root {
+  background-color: rgb(15, 23, 42);
+  color: rgb(203, 213, 225);
+}
+
+.ag-theme-alpine-dark .ag-cell,
+.ag-theme-alpine-dark .ag-full-width-row {
+  color: rgb(203, 213, 225);
+  background-color: rgb(15, 23, 42);
+}
+
+.ag-theme-alpine-dark .ag-header-cell-text {
+  color: rgb(207, 250, 254);
+}
+
+.ag-theme-alpine-dark .ag-filter-loading {
+  background-color: rgb(30, 41, 59);
+}
+
+.ag-theme-alpine-dark .ag-overlay-loading-center {
+  background-color: rgba(30, 41, 59, 0.8);
+}
+
+.ag-theme-alpine-dark .ag-overlay-no-rows-center {
+  background-color: rgb(15, 23, 42);
+  color: rgb(148, 163, 184);
+}
+
+.ag-theme-alpine-dark .ag-input-field-input {
+  background-color: rgb(30, 41, 59);
+  color: rgb(203, 213, 225);
+  border-color: rgb(51, 65, 85);
+}
+
+.ag-theme-alpine-dark .ag-input-field-input:hover {
+  border-color: rgb(71, 85, 105);
+}
+
+.ag-theme-alpine-dark .ag-input-field-input:focus {
+  border-color: rgb(56, 189, 248);
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.1);
+}
+
