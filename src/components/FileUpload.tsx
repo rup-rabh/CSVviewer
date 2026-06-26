@@ -21,7 +21,7 @@ const FileUpload = ({
     Papa.parse(file, {
       header: true,
       skipEmptyLines: true,
-        dynamicTyping: true, // IMPORTANT
+        dynamicTyping: true, 
 
       complete: (result) => {
         const data = result.data as any[];
