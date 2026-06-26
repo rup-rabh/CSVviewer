@@ -18,7 +18,18 @@ const ColumnSelector = ({
         : [...prev, column]
     );
   };
-
+  // const handleToggle = (column: string) => {
+  //   setSelectedColumns((prev) =>
+  //   {
+  //     if (prev.includes(column)) {
+  //       return prev.filter((item) => item !== column);
+  //     } else {
+  //       return [...prev, column];
+  //     }
+  //   }
+  //   );
+  // };
+  
   return (
     <section className="rounded-[32px] border border-blue-200 bg-white p-6 shadow-sm shadow-slate-200/50">
       <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">

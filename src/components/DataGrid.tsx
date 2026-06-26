@@ -25,10 +25,12 @@ const DataGrid = ({
     const value = sampleRow[column];
     let filter = "agTextColumnFilter";
 
+    // if (typeof value === "Number") {
     if (typeof value === "number") {
-      filter = "agNumberColumnFilter";
+    filter = "agNumberColumnFilter";
     }
-
+    // if (typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.text(value)) {
+    // if (typeof value === "string" && /\d{4}-\d{2}-\d{2}/.test(value)) {
     if (typeof value === "string" && /^\d{4}-\d{2}-\d{2}/.test(value)) {
       filter = "agDateColumnFilter";
     }
